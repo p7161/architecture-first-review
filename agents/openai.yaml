@@ -1,0 +1,4 @@
+interface:
+  display_name: "Architecture-First Review"
+  short_description: "Trace what a change triggers and what could stay idle"
+  default_prompt: "Use $architecture-first-review to review this change end to end. Prioritize material design issues, wasted work, and regressions. Distinguish new risks from existing ones."
